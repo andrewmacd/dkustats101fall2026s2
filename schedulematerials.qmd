@@ -265,7 +265,7 @@ Topics covered:
 
 -   Confidence and prediction intervals
 
--   Lecture webpage: Lecture 4.2
+-   Lecture webpage: [Lecture 4.2](lectures/lecture.4.2.html)
 
 ## Lab 4.1: Interpretation activity (Wednesday, December 9)
 
