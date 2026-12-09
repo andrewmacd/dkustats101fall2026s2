@@ -28,8 +28,8 @@ title: "Homework"
 
 # Final exam homework check (due Sunday, December 20 at 23:59:00)
 
-  - [Final project]
+  - [Final project](homeworks/Final Project/final.project.zip)
 
 # Final project (due Wednesday, December 23 at 23:59:00) 
 
-  - [Final project]
+  - [Final project](homeworks/Final Project/final.project.zip)

@@ -1,0 +1,110 @@
+---
+title: "Stats 101 Fall 2026 S2 final project"
+subtitle: "Flight delay analysis - Wordcount xxxx"
+date: today
+date-format: "MMMM D, YYYY"
+format:
+  html:
+    html-math-method: mathml
+    embed-resources: true
+---
+
+```{r}
+#| label: setup
+#| include: false
+
+# Put your libraries and dataset loading code here.
+```
+
+![](jfk.jpg)
+
+# Assignment instructions
+
+Airline delays can happen for complex reasons. Airport congestion, airline policies and staffing levels, bad weather, and mechanical faults can all factor into a delayed flight. Your job in this report is to analyze the main factors that predict airline delays, based on a dataset of US airline flights (helpfully provided by [Kaggle user Samuel_Pbq](https://www.kaggle.com/datasets/samuelpombourcq/us-flight-delays-and-cancellations-2025-2026?select=flights_sample.csv)). 
+
+1. Is airline associated with the length of the delay?
+2. Does length of the flight matter for the length of the delay?
+3. How about time of day of the flight and day of the week? 
+4. Do some airports or types of airports affect length of the delay?
+5. Any other factors that you wish to consider
+
+You will need to clean the dataset to focus on any flight that has `arr_delay` of greater than zero. Your response variable will be `arr_delay`
+
+To generate the the time variables, you will need to use the `lubridate` library as discussed [here](https://lubridate.tidyverse.org/). 
+
+As we have discussed in class, setting expectations is also important. In the literature review/expectations section, discuss what patterns you expect to see in the data and why. You do not need to use academic citations (though you can if you wish) but you at least need to provide links that provides a basis for your expectations.
+
+You will need to use all the material we learned in class to:
+
+1.  Think carefully about how to define and operationalize your variables. You have a lot of freedom on how to define your variables, you need to justify your choices.
+2.  Carefully unterpret summary data.
+3.  Construct a high-quality multiple regression model of `arr_delays` and the variables you have defined.
+5.  Interpret this model, including ALL relevant diagnostics and $p$ values.
+6.  Include a brief discussion of what you would recommend based on your findings to an average flyer, including any other considerations they should think about that you can extract from the data (such as other information like percent of flights delayed or delayed + cancelled).
+7.  Also note the limitations of the report and what other data you think you would need to fully understand what causes the length of the delay.
+
+## Specific requirements
+
+-   Create a new Quarto document in HTML format and name it `Delay analysis.qmd`.
+-   Rename the title of your report to `Delay analysist`
+-   Add the appropriate date and author information to the header
+-   Final report should be between 2000 and 3000 words
+    -   Maximum 8 graphs
+    -   Maximum 6 tables
+-   Suggested structure:
+    -   Introduction
+    -   Expectations and specific hypotheses
+    -   Summary statistics
+    -   Regression interpretation
+    -   Regression diagnostics
+    -   Interpret coefficients
+    -   Actionable recommendations
+    -   Concluding thoughts / comprehensive picture
+
+## Considerations
+
+Here's a **non-exhaustive** list of things you might want to do:
+
+- Adding Additional Variables to the Model: You can create one or several models, but there must be one, final, model that you focus your interpretation on. You can and perhaps should consider more variables than what is requested if you think they are relevant or important.
+
+- Filtering & Cleaning Flights: The data may need some cleaning, including recoding some variables and filtering out possible outliers or mistakes.
+
+- Variable Transformations: Consider applying transformations (e.g., log, square root) to some of the variables if they show non-linear relationship between the predictor and response variable. This could improve the quality of your regression model.
+
+- Concluding analysis: Based on your results, provide an overall picture of what are the main factors you believe lead to airline delays. What do your results mean for a person who is booking flights and would like to avoid a lengthy delay? 
+
+## Points of emphasis
+
+-   Expectations and specific hypotheses section should include some expectations you develop from finding news articles or studies related to your research question. You should specifically state some hypotheses that seem likely that 1) follow from your literature search and 2) answer the question posed in the Assignment Instructions section.
+
+-   Do not exclude a variable just because it initially does not meet the regression requirements. See if you can transform the relationship to be linear. Also consider carefully whether some variables are actually highly related to another predictor variable -- do not include collinear variables.
+
+-   You should focus your graphs and tables on that illustrating the most important information for drawing your conclusion. Choose your tables carefully such that they convey the key information needed to arrive at your conclusion. Do not make tables and graphs of irrelevant information or points that do not need discussing.
+
+-   Make sure to also interpret the coefficients. You need to interpret the impact of a one unit change in the coefficients on the response variable. You additionally need to examine whether changes in the predictor variables lead to a substantively large or small change in the predictor variable. One way to do this is creating a table of the predictor variables, examining whether a Q1 to Q3 value leads to a large or small change in the response variable. Another way is by the marginal effect plots we have previously used. 
+
+-   Your report should be a polished, quality product that you would be proud to show your boss/employer. No unnecessary printed code, poorly labeled graphs, or strange looking formatting. Use everything you have learned in this class to make a quality final product! Remember, this document is not a formal essay. Some of the differences between a business report and a formal essay are summarized in the table below and by this [link](https://students.unimelb.edu.au/academic-skills/resources/reading,-writing-and-referencing/reports/business-report-structure):
+
+![](businessreport.png)
+
+**The below is a suggested structure but you can modify it if the order does not work for you**
+
+# Introduction
+
+# Expectations and testable hypotheses
+
+# Summary statistics
+
+**Must have these three sections (Introduction, Expectations, and Summary statistics) done by the homework check due date (Sunday, December 13)**
+
+# Regression analysis
+
+## Regression form
+
+## Regression diagnostics
+
+## Interpret coefficients
+
+# Recommendations for an average flyer
+
+# Conclusion
