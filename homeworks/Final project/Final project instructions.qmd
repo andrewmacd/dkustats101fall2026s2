@@ -37,7 +37,7 @@ As we have discussed in class, setting expectations is also important. In the li
 You will need to use all the material we learned in class to:
 
 1.  Think carefully about how to define and operationalize your variables. You have a lot of freedom on how to define your variables, you need to justify your choices.
-2.  Carefully unterpret summary data.
+2.  Carefully interpret summary data.
 3.  Construct a high-quality multiple regression model of `arr_delays` and the variables you have defined.
 5.  Interpret this model, including ALL relevant diagnostics and $p$ values.
 6.  Include a brief discussion of what you would recommend based on your findings to an average flyer, including any other considerations they should think about that you can extract from the data (such as other information like percent of flights delayed or delayed + cancelled).
@@ -45,8 +45,8 @@ You will need to use all the material we learned in class to:
 
 ## Specific requirements
 
--   Create a new Quarto document in HTML format and name it `Delay analysis.qmd`.
--   Rename the title of your report to `Delay analysist`
+-   Create a new Quarto document in HTML format and name it `Flight delay analysis.qmd`.
+-   Rename the title of your report to `Flight delay analysis`
 -   Add the appropriate date and author information to the header
 -   Final report should be between 2000 and 3000 words
     -   Maximum 8 graphs
